@@ -1,5 +1,3 @@
-## Team Members  
-
 <div align="center">
 
 |심진섭|이준희|조예봄|이지수|김태영|
