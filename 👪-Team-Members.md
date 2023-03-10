@@ -2,7 +2,7 @@
 
 |심진섭|이준희|조예봄|이지수|김태영|
 |:-:|:-:|:-:|:-:|:-:|
-|<img src="https://avatars.githubusercontent.com/u/71700079?s=400&u=9e9338f1a22b811003f826b00c9b797a01aea381&v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/80378041?v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/71700079?s=400&u=39746e5ac607c719261bdd5a8fc0108a290ba975&v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/101401447?v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/100909703?v=4" width="100" height="100">|
+|<img src="https://avatars.githubusercontent.com/u/71700079?s=400&u=9e9338f1a22b811003f826b00c9b797a01aea381&v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/80378041?v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/15611739?v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/101401447?v=4" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/100909703?v=4" width="100" height="100">|
 |BE|BE|Design|FE|FE|
 |[Github](https://github.com/Jinseop-Sim)|[Github](https://github.com/Jun2-Lee)|-|[Github](https://github.com/dlwltn0430)|[Github](https://github.com/taeyomi)|
 
