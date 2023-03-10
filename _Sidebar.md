@@ -1,4 +1,4 @@
-* [Naong! Wiki](https://github.com/Jun2-Lee/Toy_project/wiki)
+* [Naong! Wiki](https://github.com/Jun2-Lee/Toy_project/wiki/Naong!-Wiki)
 * Team
   * [Members](https://github.com/Jun2-Lee/Toy_project/wiki/%F0%9F%91%AA-Team-Members)
 * Project
